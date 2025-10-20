@@ -93,11 +93,11 @@ export const Editors: FC<Props> = ({ id }) => (
       <CodeMirror
         triggerImmediately
         strategies={[EMOJI_STRATEGY]}
+        option={{ dropdown: { maxCount: 3 } }}
         codeMirrorOptions={{
           lineNumbers: true,
           value: "Hello, CodeMirror. This is a sample. :smi",
         }}
-        option={{ dropdown: { maxCount: 3 } }}
       />
     </section>
   </section>
