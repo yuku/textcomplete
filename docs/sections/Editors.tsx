@@ -58,7 +58,7 @@ export const Editors: FC<Props> = ({ id }) => (
         triggerImmediately
         strategies={[EMOJI_STRATEGY]}
         option={{ dropdown: { maxCount: 3 } }}
-        defaultValue="Hello, Textarea. This is sample. :smi"
+        defaultValue="Hello, Textarea. This is a sample. :smi"
       />
     </section>
     <section>
@@ -95,7 +95,7 @@ export const Editors: FC<Props> = ({ id }) => (
         strategies={[EMOJI_STRATEGY]}
         codeMirrorOptions={{
           lineNumbers: true,
-          value: "Hello, CodeMirror. This is sample. :smi",
+          value: "Hello, CodeMirror. This is a sample. :smi",
         }}
         option={{ dropdown: { maxCount: 3 } }}
       />
